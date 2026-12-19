@@ -1,3 +1,5 @@
+<img src="./.github/signal.svg" width="100%" alt="Florine — French practice  /  A1 to C2" />
+
 # Florine
 
 > Open-source, DELF/DALF-aligned French practice for self-learners — the full
@@ -7,9 +9,7 @@
 
 **Live:** [florine.vercel.app](https://florine.vercel.app)
 
-This is **not** Duolingo: no gamification, no implicit learning, no streaks-as-
-shame. And it is **not** an AI content generator — the curriculum follows the
-scope and sequence of established course books and **no French is considered
+The curriculum follows the scope and sequence of established course books and **no French is considered
 final without native-speaker review** (see the review rule below).
 
 ---
@@ -127,3 +127,7 @@ review a unit, that is the single most valuable contribution you can make.**
 - **Code:** [MIT](LICENSE)
 - **Content** (everything in `/content` and generated audio): [CC BY-SA 4.0](LICENSE-CONTENT)
 - **Character art** ("Strangers Vol. 1"): © Francisco Lemos, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `public/characters/strangers/CREDITS.md`
+
+---
+
+<sub>[MRG-Hazmatz](https://github.com/MRG-Hazmatz) &nbsp; / &nbsp; [GRC ISO Auditor](https://github.com/MRG-Hazmatz/grc-auditor) &nbsp; · &nbsp; [DPlearn](https://github.com/MRG-Hazmatz/dplearn) &nbsp; · &nbsp; [CC Simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator)</sub>
